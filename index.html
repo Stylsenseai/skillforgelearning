@@ -329,10 +329,3 @@ document.getElementById('y').textContent=new Date().getFullYear();
 </script>
 </body>
 </html>
-```[cite: 1, 2]
-
-### How to Fill In the Base64 String on Windows
-1. Download the edited graphic (`b7d7aed0.jpeg`)[cite: 6] into your project folder.
-2. Open PowerShell in that folder and run:
-   ```powershell
-   [Convert]::ToBase64String([IO.File]::ReadAllBytes(".\b7d7aed0.jpeg")) | Set-Clipboard
