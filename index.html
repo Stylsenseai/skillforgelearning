@@ -81,6 +81,13 @@ summary{cursor:pointer;font-weight:700;color:var(--ink)}
 .path{display:block;width:100%;max-width:900px;height:auto;border-radius:16px;border:1px solid var(--line);margin:8px 0 36px}
 .learn-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:36px;max-width:1000px}
 .learn-grid ol{padding-left:22px;margin:8px 0 14px}.learn-grid li{margin-bottom:6px}
+.banner{position:relative;overflow:hidden;background:var(--mist);border-bottom:1px solid var(--line)}
+.banner .wrap{position:relative;z-index:1;padding-top:46px;padding-bottom:46px}
+.banner .brand{font:700 clamp(2.8rem,9vw,5.6rem)/1 var(--serif);color:var(--ink);letter-spacing:-.02em;margin:0 0 10px}
+.banner .tag{font-weight:700;color:var(--ink);font-size:1.2rem;margin:0}
+.banner .sub{margin:6px 0 0;max-width:42ch}
+.banner svg{position:absolute;right:0;bottom:0;height:100%;width:min(62%,760px);z-index:0;pointer-events:none}
+@media(max-width:820px){.banner svg{width:100%;opacity:.55}}
 footer{padding:36px 0;border-top:1px solid var(--line);font-size:.95rem}
 @media(max-width:820px){.hero{grid-template-columns:1fr;gap:32px;padding-top:40px}.menu{display:none}}
 @media(max-width:820px){.menu.open{display:flex;position:absolute;top:62px;left:0;right:0;background:var(--paper);flex-direction:column;padding:12px 22px;border-bottom:1px solid var(--line)}}
@@ -94,6 +101,7 @@ footer{padding:36px 0;border-top:1px solid var(--line);font-size:.95rem}
 <button id="tg" aria-expanded="false" aria-controls="m">Menu</button>
 <ul class="menu" id="m">
 <li><a href="#home">Home</a></li><li><a href="#learning">Learning</a></li><li><a href="#programs">Training Program</a></li><li><a href="#hub">Learning Hub</a></li><li><a href="#blog">Blog</a></li><li><a href="#resources">Resources</a></li><li><a href="#faq">FAQ</a></li><li><a href="#register">Contact</a></li>
+</ul>
 <div class="themes" role="group" aria-label="Choose colours"><span>Colours</span>
 <button type="button" data-t="classic" aria-label="Light blue" title="Light blue" style="background:#eaf1f8"></button>
 <button type="button" data-t="cream" aria-label="Cream" title="Cream" style="background:#f4ead8"></button>
@@ -101,9 +109,19 @@ footer{padding:36px 0;border-top:1px solid var(--line);font-size:.95rem}
 <button type="button" data-t="purple" aria-label="Purple" title="Purple" style="background:#2b1d47"></button>
 <button type="button" data-t="navy" aria-label="Dark navy" title="Dark navy" style="background:#122234"></button>
 </div>
-</ul></nav></div></header>
+</nav></div></header>
 
 <main>
+<section class="banner" aria-label="SkillForge Institute">
+<svg viewBox="0 0 600 220" preserveAspectRatio="xMaxYMax meet" aria-hidden="true" focusable="false">
+<polygon points="120,220 270,70 360,150 450,30 600,190 600,220" style="fill:var(--blue)" opacity=".16"/>
+<polygon points="0,220 130,110 215,185 300,95 420,220" style="fill:var(--blue)" opacity=".28"/>
+<polygon points="450,30 478,78 462,72 450,96 438,70 424,76" style="fill:var(--blue)" opacity=".45"/>
+</svg>
+<div class="wrap"><p class="brand">SkillForge</p>
+<p class="tag">Shaping skills, building success.</p>
+<p class="sub">Business and AI courses for women, taught live online.</p></div></section>
+
 <section id="home" style="padding:0"><div class="wrap hero">
 <div>
 <h1>Learn AI from zero, with confidence.</h1>
@@ -252,7 +270,7 @@ footer{padding:36px 0;border-top:1px solid var(--line);font-size:.95rem}
 <details><summary>Are the classes live or recorded?</summary><p>Live online, in small batches of 10 to 15 so everyone gets attention.</p></details>
 <details><summary>Which course should I choose?</summary><p>Choose Base Camp if you are new to AI and want everyday skills. Choose AI in Motion if you study, teach or research and want AI to support that work. Not sure? Pick "Not sure yet" in the form and we will guide you.</p></details>
 <details><summary>Do I get a certificate?</summary><p>Yes, a certificate of completion when you finish the programme.</p></details>
-<details><summary>Can I pay in instalments?</summary><p>Yes, in 2 or 3 instalments. Some discounted seats are available for students and women restarting their careers.</p></details>
+<details><summary>What are the fees?</summary><p>Fee details are shared on request. Write to <a href="mailto:skillforge.inst@gmail.com">skillforge.inst@gmail.com</a> with your name and the course you are interested in, and we will send you the fees and the next batch dates.</p></details>
 </div></section>
 
 <section id="register"><div class="wrap">
@@ -271,14 +289,14 @@ footer{padding:36px 0;border-top:1px solid var(--line);font-size:.95rem}
 <label class="check"><input type="checkbox" name="consent" required> I agree that SkillForge Institute may contact me about this course.</label>
 <div><button class="btn" type="submit">Send my details</button></div>
 </form>
-<p class="note" style="margin-top:22px">Prefer to write? Email <a href="mailto:skillforge.inst@gmail.com">skillforge.inst@gmail.com</a>. WhatsApp: [number]</p>
+<p class="note" style="margin-top:22px">Prefer to write? Email <a href="mailto:skillforge.inst@gmail.com">skillforge.inst@gmail.com</a>.</p>
 </div></section>
 
 <section id="policies" class="alt"><div class="wrap">
 <h2>Policies</h2>
 <details id="privacy"><summary>Privacy policy</summary><p>We collect your name, email, phone number, city and message only to contact you about our courses and batch dates. We do not sell or share your data with third parties for marketing. You can ask us to see, correct or delete your data at any time by emailing skillforge.inst@gmail.com. [Review this text before launch.]</p></details>
 <details id="terms"><summary>Terms</summary><p>Course content is for your own learning and may not be copied or resold. Certificates are issued on completing the programme. We may reschedule a session if the trainer is unwell and will tell you in advance. [Review this text before launch.]</p></details>
-<details id="refund"><summary>Refund policy</summary><p>[Add your refund rules here: what is refundable, until when, and how to ask. Edit this before launch.]</p></details>
+<details id="refund"><summary>Refund policy</summary><p>Fees are not refundable once you have registered, so please read the course details and ask us your questions before you pay. If you are charged twice by mistake, or if we cancel a batch and cannot offer you a suitable alternative, we will refund you or move you to the next batch.</p></details>
 </div></section>
 </main>
 
